@@ -10,4 +10,4 @@ The logo files are drawn by `logo/make_logo.py` from the bold italic vartheta of
 
 - Code (Quarto configuration, styles, scripts, workflow): MIT License, see `LICENSE`.
 - Text, figures and teaching material: CC BY 4.0, see `LICENSE-CONTENT`.
-- The dobayes name, logo and icon: © 2026 dobayes, all rights reserved. They are not covered by either license.
+- The dobayes name, logo and icon are original designs created for dobayes and owned by its founder. © 2026 dobayes, all rights reserved. They are not covered by either license and may not be used without permission.

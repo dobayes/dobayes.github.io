@@ -47,7 +47,8 @@ def outline(font, cp, height, x, baseline):
     return pen.getCommands(), (xmax - xmin) * s
 
 
-NOTICE = "\u00a9 2026 dobayes. All rights reserved. The dobayes name and logo are not covered by the repository's MIT or CC BY 4.0 licenses."
+NOTICE = ("\u00a9 2026 dobayes. All rights reserved. The dobayes name, logo and icon are original designs "
+          "created for dobayes and owned by its founder. They are not covered by the repository's MIT or CC BY 4.0 licenses.")
 
 
 def svg(w, h, body, title):

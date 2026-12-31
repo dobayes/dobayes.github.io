@@ -15,13 +15,14 @@ Name and logo
 -------------
 
 The dobayes name, the dobayes logo (the vartheta followed by a vertical bar) and the
-dobayes icon are (c) 2026 dobayes. All rights reserved.
+dobayes icon are original designs created for dobayes and owned by its founder.
 
-They are not covered by the MIT License or by CC BY 4.0, including the logo and icon
-files in this repository (`logo*.svg`, `icon.svg`) and the script that draws them
-(`logo/make_logo.py`) insofar as it reproduces the logo. Please do not use them to
-represent another project or in a way that suggests endorsement by dobayes. For any
-other use, ask first.
+(c) 2026 dobayes. All rights reserved.
+
+They are not covered by the MIT License or by CC BY 4.0. This includes the logo and
+icon files in this repository (`logo*.svg`, `icon.svg`) and the logo as drawn by
+`logo/make_logo.py`. Do not use them for another project, or in a way that suggests
+endorsement by dobayes, without written permission.
 
 Fonts
 -----
