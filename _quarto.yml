@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - fonts/
+    - logo.svg
+    - logo-alt.svg
+    - icon.svg
+
+website:
+  title: "dobayes"
+  favicon: icon.svg
+
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    include-in-header:
+      text: |
+        <link rel="preload" href="fonts/stix-two-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="fonts/stix-two-text-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <meta name="description" content="do-bayes: Bayesian causal inference. The site is under construction.">

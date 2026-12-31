@@ -1,0 +1,12 @@
+---
+pagetitle: "dobayes"
+page-layout: custom
+---
+
+```{=html}
+<main class="stage">
+  <h1 class="mark-wrap"><img class="mark" src="logo.svg" width="230" height="228"
+       alt="dobayes"></h1>
+  <p class="status">Under construction</p>
+</main>
+```
