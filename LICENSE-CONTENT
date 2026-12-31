@@ -1,0 +1,30 @@
+Content license
+===============
+
+The written content of this site (text, notes, figures, slides and other teaching
+material) is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt it for any purpose, as long as you give appropriate credit
+to dobayes, link to the license and indicate if changes were made.
+
+The code that builds the site (Quarto configuration, stylesheets, scripts and
+workflows) is licensed under the MIT License; see `LICENSE`.
+
+Name and logo
+-------------
+
+The dobayes name, the dobayes logo (the vartheta followed by a vertical bar) and the
+dobayes icon are (c) 2026 dobayes. All rights reserved.
+
+They are not covered by the MIT License or by CC BY 4.0, including the logo and icon
+files in this repository (`logo*.svg`, `icon.svg`) and the script that draws them
+(`logo/make_logo.py`) insofar as it reproduces the logo. Please do not use them to
+represent another project or in a way that suggests endorsement by dobayes. For any
+other use, ask first.
+
+Fonts
+-----
+
+The STIX Two Text font files in `fonts/` keep their own license, the SIL Open Font
+License 1.1; see `fonts/OFL.txt`.

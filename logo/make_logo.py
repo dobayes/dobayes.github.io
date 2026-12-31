@@ -4,6 +4,7 @@
 
 Writes, into the folder above this one:
   logo.svg       the mark: vartheta followed by the "given" bar
+  logo-dark.svg  the mark in light blue, for the dark theme
   logo-alt.svg   backup mark: the vartheta on its own
   icon.svg       app icon / favicon: white vartheta on dark blue
 """
@@ -21,6 +22,7 @@ DEFAULT_FONTS = [
 ]
 DARK = "#03396c"      # bayesplot blue, "dark"
 MID = "#6497b1"       # bayesplot blue, "mid"
+DARK_MODE = "#9ec3e6" # light blue for the dark theme
 VARTHETA = 0x1D751    # MATHEMATICAL BOLD ITALIC THETA SYMBOL
 
 
@@ -45,12 +47,20 @@ def outline(font, cp, height, x, baseline):
     return pen.getCommands(), (xmax - xmin) * s
 
 
+NOTICE = "\u00a9 2026 dobayes. All rights reserved. The dobayes name and logo are not covered by the repository's MIT or CC BY 4.0 licenses."
+
+
 def svg(w, h, body, title):
+    meta = ('<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" '
+            'xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description>'
+            f'<dc:creator>dobayes</dc:creator><dc:rights>{NOTICE}</dc:rights>'
+            '</rdf:Description></rdf:RDF></metadata>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h:.0f}" role="img" aria-labelledby="t">'
-            f'<title id="t">{title}</title>{body}</svg>\n')
+            f'<!-- {NOTICE} -->'
+            f'<title id="t">{title}</title>{meta}{body}</svg>\n')
 
 
-def mark(font, bar_colour=DARK):
+def mark(font, bar_colour=DARK, colour=DARK):
     """vartheta | : glyph 180 tall; the bar runs from above the glyph to below its baseline."""
     pad, gh = 10, 180
     top, base = pad + 14, pad + 14 + gh
@@ -58,7 +68,7 @@ def mark(font, bar_colour=DARK):
     bar_w = 22
     gap = 30
     bx = pad + gw + gap
-    body = (f'<path d="{d}" fill="{DARK}"/>'
+    body = (f'<path d="{d}" fill="{colour}"/>'
             f'<rect x="{bx:.1f}" y="{pad}" width="{bar_w}" height="{gh + 28}" rx="3" fill="{bar_colour}"/>')
     return svg(bx + bar_w + pad, gh + 28 + 2 * pad, body, "dobayes: the letter vartheta followed by a vertical bar")
 
@@ -80,7 +90,9 @@ def icon(font):
 if __name__ == "__main__":
     f = load_font()
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-    for name, content in (("logo.svg", mark(f)), ("logo-alt.svg", alt(f)), ("icon.svg", icon(f))):
+    marks = (("logo.svg", mark(f)), ("logo-dark.svg", mark(f, DARK_MODE, DARK_MODE)),
+             ("logo-alt.svg", alt(f)), ("icon.svg", icon(f)))
+    for name, content in marks:
         with open(os.path.join(out, name), "w") as fh:
             fh.write(content)
         print("wrote", name)
